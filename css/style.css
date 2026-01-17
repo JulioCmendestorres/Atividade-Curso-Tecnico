@@ -1,0 +1,131 @@
+
+/* GERAL */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
+
+html {
+    scroll-behavior: smooth;
+  }
+body{
+    padding: 0;
+    box-sizing: border-box;
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 1px;
+    background: #000000;
+    background-repeat: no-repeat;
+}
+
+/* NAVBAR */
+
+nav{
+    
+    display: flex;
+    justify-content: center;
+    background-color: transparent;
+    align-items: center;
+    height: 80px;
+    
+}
+a{
+    text-decoration: none;
+    color: white;
+    transition: all 150ms ease-in;
+}
+a:hover{
+    font-size: 20px;
+
+}
+li:hover{
+    transform: skew(3deg)
+}
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    width: 100%;
+    max-width: 1580px;
+}
+
+nav ul li {
+    list-style: none;
+}
+.logo_container{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    /* opacity: 30%; */
+}
+
+.logo{
+    width: 1000px;
+}
+/* Main */
+.historia, .npcs, .chefes, .areas{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    justify-content:space-around;
+    align-items: center;
+    border-bottom: 1px solid white;
+}
+.trailer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    align-items: center;
+}
+.container_logo img{
+    width: 45%;
+}
+.card{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    max-width: 1400px ;
+   align-items: center;
+padding: 40px;
+    
+}
+.texto_principal{
+    width: 460px;
+    padding: 40px;
+    color: white;
+    text-align: justify;
+    padding-top: 90px;
+}
+
+.img_padrao{
+    width: 500px;
+    transition: all 120ms ease-in;
+}
+.img_area{
+    width: 556px;
+    /* transition: all 500ms ease-out; */
+}
+.img_area:hover{
+    width: 100%;
+    cursor: pointer;
+
+}
+.img_padrao:hover{
+    transform: scale(1.2);
+    cursor: pointer;
+}
+h1{
+    text-align: center;
+    color: white;
+    font-size: 36px;
+}
+
+#back{
+    position:fixed;
+	bottom:15px;
+	right:25px;
+    font-size:  16px !important
+}
+video{
+    width: 1710px
+
+}
